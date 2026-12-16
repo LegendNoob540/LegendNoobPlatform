@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://legendnoobplatform.pages.dev/sitemap.xml
